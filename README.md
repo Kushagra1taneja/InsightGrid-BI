@@ -97,7 +97,8 @@ database.sql          # MySQL schema
 ---
 
 ## Screenshots
-- See `Samples/` for dark and light mode previews
-- ![Dark Mode](Samples/Dark_mode.png)
-- ![Light Mode](Samples/Light_mode.png)
+- Dark and light mode previews
+<img width="1827" height="996" alt="Light_Mode" src="https://github.com/user-attachments/assets/43f21dd1-82a8-438e-b4c3-76012e663307" />
+<img width="1898" height="1155" alt="Dark_Mode" src="https://github.com/user-attachments/assets/3305ef72-54a4-45c3-85c1-533fe00e828d" />
+
 
