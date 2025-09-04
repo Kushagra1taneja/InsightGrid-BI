@@ -98,6 +98,6 @@ database.sql          # MySQL schema
 
 ## Screenshots
 - See `Samples/` for dark and light mode previews
-- ![Dark Mode](Samples/dark_mode.png)
-- ![Light Mode](Samples/light_mode.png)
+- ![Dark Mode](Samples/Dark_mode.png)
+- ![Light Mode](Samples/Light_mode.png)
 
